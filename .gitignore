@@ -1,0 +1,16 @@
+# Compiled executables
+sensor_ecu
+controller_ecu
+actuator_ecu
+diagnostic_ecu
+dashboard_ecu
+
+# Object files
+*.o
+
+# Temporary files
+*~
+*.swp
+
+# Runtime logs
+*.log
